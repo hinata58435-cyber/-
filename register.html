@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="نموذج التسجيل في مدرسة الهدى" data-ar="نموذج التسجيل في مدرسة الهدى" data-en="Registration Form at Al-Huda School">
+    <title data-ar="التسجيل | مدرسة الهدى" data-en="Registration | Al-Huda School">التسجيل | مدرسة الهدى</title>
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="assets/images/school-logo.png">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <a href="index.html" class="brand">
+            <img src="assets/images/school-logo.png" alt="شعار مدرسة الهدى" data-ar-alt="شعار مدرسة الهدى" data-en-alt="Al-Huda School Logo">
+            <span data-ar="مدرسة الهدى" data-en="Al-Huda School">مدرسة الهدى</span>
+        </a>
+
+        <nav class="main-nav">
+            <a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+            <a href="about.html" data-ar="من نحن" data-en="About Us">من نحن</a>
+            <a href="register.html" class="active" data-ar="التسجيل" data-en="Registration">التسجيل</a>
+            <a href="videos.html" data-ar="الفيديوهات" data-en="Videos">الفيديوهات</a>
+            <a href="contact.html" data-ar="اتصل بنا" data-en="Contact Us">اتصل بنا</a>
+        </nav>
+
+        <button type="button" class="language-toggle" id="languageToggle" aria-label="Change language">EN</button>
+        <button type="button" class="login-open-btn" id="openLogin" data-ar="تسجيل الدخول" data-en="Log In">
+            تسجيل الدخول
+        </button>
+    </header>
+
+    <main>
+
+        <section class="page-banner">
+            <span data-ar="انضم إلينا" data-en="Join Us">انضم إلينا</span>
+            <h1 data-ar="التسجيل في مدرسة الهدى" data-en="Registration at Al-Huda School">التسجيل في مدرسة الهدى</h1>
+            <p data-ar="ابدأ رحلتك التعليمية معنا، ويسعدنا استقبال طلبك." data-en="Start your educational journey with us. We look forward to receiving your application.">ابدأ رحلتك التعليمية معنا، ويسعدنا استقبال طلبك.</p>
+        </section>
+
+        <section class="registration-section">
+
+            <div class="registration-info">
+                <h2 data-ar="خطوتك الأولى نحو مستقبل أفضل" data-en="Your First Step Toward a Better Future">خطوتك الأولى نحو مستقبل أفضل</h2>
+                <p data-ar="يسعدنا اهتمامك بالتسجيل في مدرسة الهدى. يرجى تعبئة البيانات التالية بدقة حتى نتمكن من مراجعة طلبك والتواصل معك." data-en="We appreciate your interest in registering at Al-Huda School. Please complete the following information accurately so we can review your application and contact you.">يسعدنا اهتمامك بالتسجيل في مدرسة الهدى. يرجى تعبئة البيانات التالية بدقة حتى نتمكن من مراجعة طلبك والتواصل معك.</p>
+
+                <div class="registration-step">
+                    <span>01</span>
+                    <div>
+                        <h3 data-ar="تعبئة البيانات" data-en="Complete the Form">تعبئة البيانات</h3>
+                        <p data-ar="أدخل بيانات الطالب ووسائل التواصل." data-en="Enter the student information and contact details.">أدخل بيانات الطالب ووسائل التواصل.</p>
+                    </div>
+                </div>
+
+                <div class="registration-step">
+                    <span>02</span>
+                    <div>
+                        <h3 data-ar="مراجعة الطلب" data-en="Application Review">مراجعة الطلب</h3>
+                        <p data-ar="تتم مراجعة المعلومات المقدمة." data-en="The submitted information will be reviewed.">تتم مراجعة المعلومات المقدمة.</p>
+                    </div>
+                </div>
+
+                <div class="registration-step">
+                    <span>03</span>
+                    <div>
+                        <h3 data-ar="التواصل مع الأسرة" data-en="Family Contact">التواصل مع الأسرة</h3>
+                        <p data-ar="يتم التواصل لاستكمال إجراءات التسجيل." data-en="The family will be contacted to complete the registration process.">يتم التواصل لاستكمال إجراءات التسجيل.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="registration-form-card">
+                <div class="form-heading">
+                    <span data-ar="نموذج التسجيل" data-en="Registration Form">نموذج التسجيل</span>
+                    <h2 data-ar="بيانات الطالب" data-en="Student Information">بيانات الطالب</h2>
+                    <p data-ar="يرجى تعبئة جميع الحقول المطلوبة." data-en="Please complete all required fields.">يرجى تعبئة جميع الحقول المطلوبة.</p>
+                </div>
+
+                <form id="studentRegistrationForm">
+
+                    <div class="registration-fields">
+
+                        <div class="registration-field">
+                            <label for="studentName" data-ar="اسم الطالب الكامل *" data-en="Student Full Name *">اسم الطالب الكامل *</label>
+                            <input type="text" id="studentName"
+                                   name="studentName"
+                                   minlength="3" maxlength="120"
+                                   placeholder="أدخل اسم الطالب" data-ar-placeholder="أدخل اسم الطالب" data-en-placeholder="Enter the student name" required>
+                        </div>
+
+                        <div class="registration-field">
+                            <label for="parentEmail" data-ar="البريد الإلكتروني *" data-en="Email Address *">البريد الإلكتروني *</label>
+                            <input type="email" id="parentEmail"
+                                   name="parentEmail"
+                                   maxlength="254"
+                                   placeholder="example@email.com" required>
+                        </div>
+
+                        <div class="registration-field">
+                            <label for="parentPhone" data-ar="رقم الهاتف *" data-en="Phone Number *">رقم الهاتف *</label>
+                            <input type="tel" id="parentPhone"
+                                   name="parentPhone"
+                                   pattern="\+?[\d\s-]{9,16}"
+                                   placeholder="+966 5XXXXXXXX" required>
+                        </div>
+
+                        <div class="registration-field">
+                            <label for="studentGender" data-ar="جنس الطالب *" data-en="Student Gender *">جنس الطالب *</label>
+                            <select id="studentGender" name="gender" required>
+                                <option value="" data-ar="اختر الجنس" data-en="Select Gender">اختر الجنس</option>
+                                <option value="male" data-ar="ذكر" data-en="Male">ذكر</option>
+                                <option value="female" data-ar="أنثى" data-en="Female">أنثى</option>
+                            </select>
+                        </div>
+
+                        <div class="registration-field full-field">
+                            <label for="studentStage" data-ar="المرحلة الدراسية *" data-en="Educational Stage *">المرحلة الدراسية *</label>
+                            <select id="studentStage" name="stage" required>
+                                <option value="" data-ar="اختر المرحلة الدراسية" data-en="Select Educational Stage">اختر المرحلة الدراسية</option>
+                                <option value="kindergarten" data-ar="رياض الأطفال" data-en="Kindergarten">رياض الأطفال</option>
+                                <option value="primary" data-ar="المرحلة الابتدائية" data-en="Primary School">المرحلة الابتدائية</option>
+                                <option value="middle" data-ar="المرحلة المتوسطة" data-en="Middle School">المرحلة المتوسطة</option>
+                                <option value="secondary" data-ar="المرحلة الثانوية" data-en="High School">المرحلة الثانوية</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <div class="interests-section">
+                        <h3 data-ar="الاهتمامات والأنشطة" data-en="Interests and Activities">الاهتمامات والأنشطة</h3>
+                        <p data-ar="يمكنك اختيار ثلاثة اهتمامات كحد أقصى." data-en="You can select up to three interests.">يمكنك اختيار ثلاثة اهتمامات كحد أقصى.</p>
+
+                        <div class="interest-options">
+                            <label>
+                                <input type="checkbox" name="interests"
+                                       value="science">
+                                <span data-ar="العلوم" data-en="Science">العلوم</span>
+                            </label>
+
+                            <label>
+                                <input type="checkbox" name="interests"
+                                       value="arts">
+                                <span data-ar="الفنون" data-en="Arts">الفنون</span>
+                            </label>
+
+                            <label>
+                                <input type="checkbox" name="interests"
+                                       value="sports">
+                                <span data-ar="الرياضة" data-en="Sports">الرياضة</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <label class="terms-check">
+                        <input type="checkbox" id="acceptTerms" required>
+                        <span data-ar="أوافق على صحة البيانات المقدمة." data-en="I confirm that the information provided is correct.">أوافق على صحة البيانات المقدمة.</span>
+                    </label>
+
+                    <button type="submit" class="registration-submit">
+                        <span data-ar="إرسال طلب التسجيل" data-en="Submit Registration">إرسال طلب التسجيل</span>
+                    </button>
+
+                    <p id="registrationMessage" class="form-message"
+                       role="status" aria-live="polite"></p>
+
+                </form>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>© <span id="currentYear"></span> <span data-ar="مدرسة الهدى. جميع الحقوق محفوظة." data-en="Al-Huda School. All rights reserved.">مدرسة الهدى. جميع الحقوق محفوظة.</span></p>
+    </footer>
+
+    <!-- خلفية النافذة المنبثقة -->
+    <div class="modal-overlay" id="loginOverlay"></div>
+
+    <!-- نافذة تسجيل الدخول -->
+    <section class="auth-modal" id="authModal"
+             role="dialog" aria-modal="true"
+             aria-labelledby="loginTitle">
+
+        <button type="button" class="modal-close" id="closeLogin"
+                aria-label="إغلاق النافذة" data-ar-aria-label="إغلاق النافذة" data-en-aria-label="Close Window">&times;</button>
+
+        <div class="auth-form login-form">
+            <h2 id="loginTitle" data-ar="تسجيل الدخول" data-en="Log In">تسجيل الدخول</h2>
+            <p class="modal-description" data-ar="مرحباً بعودتك إلى مدرسة الهدى" data-en="Welcome Back to Al-Huda School">مرحباً بعودتك إلى مدرسة الهدى</p>
+
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="loginEmail" data-ar="البريد الإلكتروني" data-en="Email Address">البريد الإلكتروني</label>
+                    <input type="email" id="loginEmail"
+                           placeholder="أدخل بريدك الإلكتروني" data-ar-placeholder="أدخل بريدك الإلكتروني" data-en-placeholder="Enter your email address" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="loginPassword" data-ar="كلمة المرور" data-en="Password">كلمة المرور</label>
+                    <input type="password" id="loginPassword" autocomplete="current-password"
+                           placeholder="أدخل كلمة المرور" data-ar-placeholder="أدخل كلمة المرور" data-en-placeholder="Enter your password" required>
+                </div>
+
+                <button type="submit" class="auth-submit" data-ar="دخول" data-en="Log In">دخول</button>
+
+                <p class="switch-form">
+                    <span data-ar="ليس لديك حساب؟" data-en="No account yet?">ليس لديك حساب؟</span>
+                    <button type="button" class="switch-to-register" data-ar="إنشاء حساب" data-en="Create Account">إنشاء حساب</button>
+                </p>
+            </form>
+        </div>
+
+        <div class="auth-form register-form">
+            <h2 data-ar="إنشاء حساب" data-en="Create Account">إنشاء حساب</h2>
+            <p class="modal-description" data-ar="أنشئ حسابك للانضمام إلى مدرسة الهدى" data-en="Create your account to join Al-Huda School">أنشئ حسابك للانضمام إلى مدرسة الهدى</p>
+
+            <form id="createAccountForm">
+                <div class="form-group">
+                    <label for="registerName" data-ar="الاسم الكامل" data-en="Full Name">الاسم الكامل</label>
+                    <input type="text" id="registerName"
+                           placeholder="أدخل اسمك الكامل" data-ar-placeholder="أدخل اسمك الكامل" data-en-placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="registerEmail" data-ar="البريد الإلكتروني" data-en="Email Address">البريد الإلكتروني</label>
+                    <input type="email" id="registerEmail"
+                           placeholder="أدخل بريدك الإلكتروني" data-ar-placeholder="أدخل بريدك الإلكتروني" data-en-placeholder="Enter your email address" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="registerPassword" data-ar="كلمة المرور" data-en="Password">كلمة المرور</label>
+                    <input type="password" id="registerPassword" autocomplete="new-password"
+                           placeholder="أنشئ كلمة مرور" data-ar-placeholder="أنشئ كلمة مرور" data-en-placeholder="Create a password" minlength="8" required>
+                </div>
+
+                <button type="submit" class="auth-submit" data-ar="إنشاء الحساب" data-en="Create Account">إنشاء الحساب</button>
+
+                <p class="switch-form">
+                    <span data-ar="لديك حساب بالفعل؟" data-en="Already have an account?">لديك حساب بالفعل؟</span>
+                    <button type="button" class="switch-to-login" data-ar="تسجيل الدخول" data-en="Log In">تسجيل الدخول</button>
+                </p>
+            </form>
+        </div>
+    </section>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
